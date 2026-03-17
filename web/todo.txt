@@ -1,0 +1,1 @@
+- Add security whitepaper (PDF) and link it from the hero CTA button
